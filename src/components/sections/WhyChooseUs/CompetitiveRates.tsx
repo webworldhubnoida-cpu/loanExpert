@@ -1,7 +1,7 @@
-import React from 'react';
-import { motion } from 'framer-motion';
-import { BadgePercent, ArrowRight } from 'lucide-react';
-import { Link } from 'react-router-dom';
+import React from "react";
+import { motion } from "framer-motion";
+import { BadgePercent, ArrowRight } from "lucide-react";
+import { Link } from "react-router-dom";
 
 const CompetitiveRates = () => (
   <section className="py-24 bg-white overflow-hidden">
@@ -22,21 +22,36 @@ const CompetitiveRates = () => (
             <h2 className="text-4xl md:text-5xl font-bold text-slate-900 mb-8 leading-tight">
               Our interest rates are competitive & affordable.
             </h2>
+
             <div className="space-y-6 text-slate-500 text-lg leading-relaxed mb-12">
               <p>
-                Senectus et netus et malesuada fames ac turpis egestas. Vivamus arcu felis bibendum ut tristique et. Urna porttitor rhoncus dolor purus. Faucibus interdum posuere lorem ipsum. Dignissim enim sit amet venenatis urna cursus eget nunc scelerisque.
+                At Loan Expert India, we work with trusted financial partners to
+                offer loan options with competitive interest rates and
+                transparent terms. Our goal is to help you access the funds you
+                need without putting unnecessary pressure on your finances.
               </p>
+
               <p>
-                Etiam dignissim diam quis enim lobortis scelerisque fermentum. Ipsum consequat nisl vel pretium lectus quam id leo in. Ut ornare lectus sit amet est placerat in egestas erat.
+                Whether you are applying for a personal loan, business loan, or
+                another type of financial support, our team helps you find the
+                best loan plan with affordable repayment options and flexible
+                tenure.
               </p>
             </div>
-            
-            <Link to="/contact" className="inline-flex bg-finance-blue text-white px-10 py-5 rounded-full font-bold text-lg hover:scale-105 transition-transform shadow-xl shadow-finance-blue/20 items-center gap-2 group">
-              Our Features <ArrowRight size={20} className="group-hover:translate-x-1 transition-transform" />
+
+            <Link
+              to="/contact"
+              className="inline-flex bg-finance-blue text-white px-10 py-5 rounded-full font-bold text-lg hover:scale-105 transition-transform shadow-xl shadow-finance-blue/20 items-center gap-2 group"
+            >
+              Our Features{" "}
+              <ArrowRight
+                size={20}
+                className="group-hover:translate-x-1 transition-transform"
+              />
             </Link>
           </motion.div>
         </div>
-        
+
         <div className="flex-1">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <motion.div
@@ -45,14 +60,14 @@ const CompetitiveRates = () => (
               viewport={{ once: true }}
               className="rounded-2xl overflow-hidden shadow-xl"
             >
-              <img 
-                src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&q=80&w=600" 
-                alt="Business Loan Document" 
+              <img
+                src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&q=80&w=600"
+                alt="Business Loan Document"
                 className="w-full h-full object-cover min-h-[250px]"
                 referrerPolicy="no-referrer"
               />
             </motion.div>
-            
+
             <motion.div
               initial={{ opacity: 0, scale: 0.9 }}
               whileInView={{ opacity: 1, scale: 1 }}
@@ -61,10 +76,15 @@ const CompetitiveRates = () => (
               className="bg-finance-gold p-8 rounded-2xl shadow-xl text-white flex flex-col justify-center"
             >
               <BadgePercent size={40} className="mb-6 opacity-80" />
-              <h4 className="text-2xl font-bold mb-4">Competitive loan rates.</h4>
-              <p className="text-white/90 leading-relaxed">Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>
+              <h4 className="text-2xl font-bold mb-4">
+                Competitive loan rates.
+              </h4>
+              <p className="text-white/90 leading-relaxed">
+                Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus
+                leo.
+              </p>
             </motion.div>
-            
+
             <motion.div
               initial={{ opacity: 0, scale: 0.9 }}
               whileInView={{ opacity: 1, scale: 1 }}
@@ -73,10 +93,15 @@ const CompetitiveRates = () => (
               className="bg-finance-gold p-8 rounded-2xl shadow-xl text-white flex flex-col justify-center order-last md:order-none"
             >
               <BadgePercent size={40} className="mb-6 opacity-80" />
-              <h4 className="text-2xl font-bold mb-4">Our rates beat competitors.</h4>
-              <p className="text-white/90 leading-relaxed">Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>
+              <h4 className="text-2xl font-bold mb-4">
+                Our rates beat competitors.
+              </h4>
+              <p className="text-white/90 leading-relaxed">
+                Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus
+                leo.
+              </p>
             </motion.div>
-            
+
             <motion.div
               initial={{ opacity: 0, scale: 0.9 }}
               whileInView={{ opacity: 1, scale: 1 }}
@@ -84,9 +109,9 @@ const CompetitiveRates = () => (
               transition={{ delay: 0.3 }}
               className="rounded-2xl overflow-hidden shadow-xl"
             >
-              <img 
-                src="https://holistic-e.com/wp-content/uploads/2025/09/Competitive-SME-Lending-Rates-Business-Loan-Interest-Rate-2048x1366.jpeg" 
-                alt="Money Hand" 
+              <img
+                src="https://holistic-e.com/wp-content/uploads/2025/09/Competitive-SME-Lending-Rates-Business-Loan-Interest-Rate-2048x1366.jpeg"
+                alt="Money Hand"
                 className="w-full h-full object-cover min-h-[250px]"
                 referrerPolicy="no-referrer"
               />
